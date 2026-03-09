@@ -25,7 +25,7 @@ import {
 
 // Import Modular Components
 import { CONTENT_DATA } from '@/constants/contentData';
-import { MatrixRain, CyberGrid, NetworkPulse } from '@/components/BackgroundAnimations';
+import { MatrixRain, CyberGrid, NetworkPulse } from '@/components/terminal/BackgroundAnimations';
 import TypewriterText from '@/components/TypewriterText';
 import TerminalView from '@/components/TerminalView';
 

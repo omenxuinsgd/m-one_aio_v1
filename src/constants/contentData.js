@@ -89,7 +89,7 @@ export const CONTENT_DATA = [
     tag: "Threat Intel", 
     Icon: Printer, 
     status: "Sistem Pencetakan Thermal",
-    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=800" 
+    image: "https://i.pinimg.com/originals/a4/b7/e6/a4b7e69536c034f063ac40635e9c62a0.gif" 
   },
   { 
     id: 6, 
